@@ -1,7 +1,7 @@
 -------------------
 Introduction
 -------------------
-Sprite Sheet Manipulator
+Sprite Sheet Manipulator  
 Version: 0.80
 
 -------------------
@@ -35,7 +35,7 @@ Press the key (6) to switch flag 6, which determines if the sprite numbers are s
 -------------------
 Author:
 -------------------
-Made by Crístian dias de Oliveira.
+Made by Crístian dias de Oliveira.  
 Interface and icon also drawn by me.
 
 Contact: ken-cristian@hotmail.com
