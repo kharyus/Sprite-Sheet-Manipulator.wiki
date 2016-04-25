@@ -43,5 +43,5 @@ Contact: ken-cristian@hotmail.com
 -------------------
 Credits:
 -------------------
-Made with SFML:		http://www.sfml-dev.org/
-	  TGUI:		https://tgui.eu/
+Made with SFML: http://www.sfml-dev.org/
+TGUI: https://tgui.eu/
